@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pablo Blasberg · Artista visual</title>
+<meta name="claude:search" content="Sitio personal de un pintor abstracto, presentado como una sala de galería oscura: una pintura grande abre la página, luego una grilla pareja de detalles cuadrados de pinturas, un video de una muestra y una serie de obras sobre papel que se abren a pantalla completa, un texto de exposición, una biografía con premios y muestras, y contacto. También llamado portfolio de artista o galería en línea.">
+<meta name="description" content="Pablo Blasberg, artista argentino: pinturas abstractas y obra sobre papel. Biografía, exposiciones y contacto.">
+<link rel="canonical" href="https://www.blasberg.art/es/">
+<link rel="alternate" hreflang="es" href="https://www.blasberg.art/es/">
+<link rel="alternate" hreflang="en" href="https://www.blasberg.art/">
+<link rel="alternate" hreflang="x-default" href="https://www.blasberg.art/">
+<meta property="og:title" content="Pablo Blasberg · Artista visual">
+<meta property="og:description" content="Pablo Blasberg, artista argentino: pinturas abstractas y obra sobre papel. Biografía, exposiciones y contacto.">
+<meta property="og:image" content="https://www.blasberg.art/img/f/incertidumbre-sostenida.webp">
+<meta name="theme-color" content="#141414">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141414;--wall:#1c1c1c;--ink:#ededea;--mute:#9b9b96;--rule:#2e2e2c;--acc:#35c2b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Outfit",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(5vw,18px)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(20,20,20,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:60px}
+.brand{font-weight:500;font-size:19px;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--mute);font-weight:300}
+.nav{display:flex;align-items:center;gap:clamp(12px,2.2vw,28px);font-size:15px}
+.nav a{text-decoration:none;color:var(--mute);transition:color .2s}
+.nav a:hover{color:var(--ink)}
+.nav .lg{border:1px solid var(--rule);padding:4px 10px;color:var(--ink);font-size:13px;letter-spacing:.04em}
+.nav .lg:hover{border-color:var(--acc)}
+@media (max-width:760px){.nav a.o{display:none}}
+
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(36px,6vw,88px)}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.hero figure img{max-height:64vh}}
+h1{font:300 clamp(46px,7vw,96px)/.98 "Outfit",sans-serif;letter-spacing:-.035em;margin:0}
+h1 b{display:block;font-weight:600}
+.sub{font-size:clamp(18px,1.8vw,22px);color:var(--acc);margin:20px 0 0;font-weight:400}
+.lead{max-width:46ch;margin:18px 0 0;color:#c9c9c4;font-size:clamp(17px,1.5vw,19px);font-weight:300}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;margin-top:30px;border:1px solid var(--ink);text-decoration:none;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:#0d0d0d}
+.hero figure{margin:0 auto;width:fit-content;max-width:100%}
+.hero figure button{all:unset;cursor:zoom-in;display:block;width:100%}
+.hero figure img{display:block;width:auto;height:auto;max-width:100%;max-height:78vh;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+figcaption,.cap2{font-size:13px;color:var(--mute);padding-top:10px;font-weight:300}
+
+section{padding-block:clamp(56px,8vw,112px);border-top:1px solid var(--rule)}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 28px;margin-bottom:clamp(28px,4vw,48px)}
+h2{font:300 clamp(34px,4.6vw,56px)/1.02 "Outfit",sans-serif;letter-spacing:-.03em;margin:0}
+.note{color:var(--mute);margin:0;font-weight:300;max-width:52ch}
+
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:clamp(22px,3vw,40px) clamp(14px,2vw,28px)}
+.wall.d{grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr))}
+@media (max-width:520px){.wall,.wall.d{grid-template-columns:1fr 1fr}}
+.card{all:unset;box-sizing:border-box;display:block;width:100%;cursor:zoom-in}
+.card .im{position:relative;display:block;aspect-ratio:1;background:var(--wall);overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform .6s}
+.card img.ok{opacity:1}
+.card:hover img{transform:scale(1.025)}
+.pill{position:absolute;z-index:1;left:10px;top:10px;background:#d8322a;color:#fff;font-size:12px;font-weight:500;line-height:1;padding:6px 10px;border-radius:999px;letter-spacing:.01em;font-style:normal}
+.pill.in{position:static;display:inline-block;vertical-align:2px;margin-left:8px}
+.card .t{display:block;margin-top:10px;font-size:15px;line-height:1.35}
+.card .m{display:block;font-size:13px;color:var(--mute);font-weight:300;margin-top:2px}
+.card:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+
+.expo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+@media (max-width:860px){.expo{grid-template-columns:1fr}}
+.meta{color:var(--acc);margin:14px 0 26px;font-size:15px}
+.expo p{margin:0 0 16px;color:#d2d2cd;font-weight:300;max-width:60ch}
+blockquote{margin:0;padding-left:clamp(18px,2.4vw,32px);border-left:1px solid var(--acc);font:italic 400 clamp(20px,1.9vw,24px)/1.5 'Cormorant Garamond',Georgia,serif;color:#e4e4df}
+blockquote cite{display:block;margin-top:16px;font:400 15px/1.4 'Outfit',system-ui,sans-serif;font-style:normal;color:var(--mute)}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,18px);margin:clamp(40px,5vw,64px) 0 0}
+.ph img,.wide img{width:100%;height:auto}
+.ph figcaption{grid-column:1/-1;padding-top:0}
+@media (max-width:700px){.ph{grid-template-columns:1fr}}
+.wide{margin:clamp(28px,4vw,44px) 0 0}
+.vid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(56px,7vw,96px)}
+.vtx h3{font-weight:300;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.02em;margin:0 0 16px}
+.mtx p{margin:0 0 16px;color:#d2d2cd;font-weight:300;max-width:60ch}
+.pano{margin:clamp(36px,5vw,56px) calc(50% - 50vw) 0;}
+.pano img{width:100%;height:auto;min-height:220px;object-fit:cover}
+.pano figcaption{padding:10px max(5vw,18px) 0;max-width:1280px;margin:0 auto}
+.just{margin:clamp(14px,2vw,24px) 0 0;display:grid;gap:clamp(8px,1vw,14px)}
+.jrow{display:flex;gap:clamp(8px,1vw,14px)}
+.jrow img{min-width:0;width:0;height:auto}
+.just figcaption{padding-top:0}
+@media (max-width:640px){.jrow{flex-direction:column}.jrow img{width:100%}}
+@media (max-width:860px){.vid{grid-template-columns:1fr}}
+.vtx p{color:#d2d2cd;font-weight:300;max-width:52ch;margin:0}
+.vtx .meta{color:var(--acc);margin:14px 0 22px}
+.vid figure{margin:0}
+.yt{all:unset;position:relative;display:block;width:100%;aspect-ratio:16/9;background:#000;cursor:pointer;overflow:hidden}
+.yt img,.yt iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.yt .pl{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(20,20,20,.78);border:1px solid var(--ink);display:grid;place-items:center;color:var(--ink);transition:background .2s,color .2s}
+.yt .pl svg{width:30px;height:30px;margin-left:4px}
+.yt:hover .pl,.yt:focus-visible .pl{background:var(--acc);border-color:var(--acc);color:#0d0d0d}
+.jury{margin:clamp(40px,5vw,64px) 0 0}
+.jury .jrow img{width:0;min-width:0;height:auto}
+@media (max-width:640px){.jury .jrow img{width:100%}}
+.jury figcaption{font-size:15px;padding-top:12px}
+.jury figcaption b{font-weight:500;color:var(--ink)}
+.rows a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule);transition:color .2s,border-color .2s}
+.rows a:hover{color:var(--acc);border-color:var(--acc)}
+.rows a i{font-style:normal;color:var(--acc);font-size:.85em}
+.bio{columns:2 340px;column-gap:clamp(28px,4vw,56px);margin-top:clamp(28px,4vw,44px)}
+.bio p{margin:0 0 18px;color:#d2d2cd;font-weight:300;break-inside:avoid-column}
+.lists{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(28px,5vw,72px);margin-top:clamp(40px,5vw,64px)}
+@media (max-width:900px){.lists{grid-template-columns:1fr}}
+h3{font-weight:500;font-size:20px;margin:0 0 12px}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.rows li{display:grid;grid-template-columns:3.6em 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px;font-weight:300;color:#d2d2cd}
+.rows li b{font-weight:500;color:var(--acc)}
+
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
+.contact .wide{margin:0}
+@media (max-width:860px){.contact{grid-template-columns:1fr}}
+.buy{margin:22px 0 18px;padding:16px 18px;border-left:3px solid #d8322a;background:#1b1b1b}
+.buy b{display:block;font-weight:500;font-size:17px;margin-bottom:4px}
+.buy p{margin:0;color:#d2d2cd;font-weight:300;font-size:16px}
+.buyl{display:inline-block;margin-left:6px;color:var(--ink);text-decoration:none;border-bottom:1px solid #d8322a;white-space:nowrap}
+.buyl:hover{color:#ff6a5f}
+.links{display:grid;gap:0;border-top:1px solid var(--rule)}
+.links a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:clamp(19px,2vw,26px);font-weight:300;transition:color .2s}
+.links a small{font-size:14px;color:var(--mute)}
+.links a:hover{color:var(--acc)}
+footer{border-top:1px solid var(--rule);padding-block:28px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+
+.lb{position:fixed;inset:0;z-index:50;background:#0b0b0b;display:none;grid-template-rows:auto 1fr auto}
+.lb.on{display:grid}
+.lb .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px max(3vw,14px)}
+.lb .ttl b{display:block;font-weight:500}
+.lb .ttl span{font-size:14px;color:var(--mute);font-weight:300}
+.ctl{display:flex;gap:6px}
+.ib{appearance:none;width:44px;height:44px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.ib:hover{border-color:var(--acc)}
+.ib svg{width:20px;height:20px}
+.stage{display:grid;place-items:center;padding:0 max(3vw,14px);overflow:hidden}
+.stage img{max-width:100%;max-height:calc(100vh - 140px);max-height:calc(100dvh - 140px);object-fit:contain;opacity:0;transition:opacity .3s}
+.stage img.ok{opacity:1}
+.stage img{cursor:zoom-in;transition:opacity .3s,transform .25s ease-out}
+.stage.zm img{cursor:zoom-out;transform:scale(var(--z,2.2))}
+.stage.zm{cursor:zoom-out}
+.zh{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);font-size:13px;color:var(--mute);pointer-events:none}
+.cnt{text-align:center;font-size:13px;color:var(--mute);padding:10px}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="/es/">blasberg<span>.art</span></a>
+  <nav class="nav" aria-label="Pinturas">
+    <a href="#pinturas">Pinturas</a><a class="o" href="#obra-sobre-papel">Obra sobre papel</a><a class="o" href="#exposicion">Exposición</a><a class="o" href="#mirar">Mirar para verse</a><a href="#bio">Bio</a><a class="o" href="#contacto">Contacto</a>
+    <a class="lg" href="/" hreflang="en" lang="en" title="English">EN</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Pablo <b>Blasberg</b></h1>
+    <p class="sub">Artista visual</p>
+    <p class="lead">Artista argentino. Durante más de treinta años dibujó para diarios de Argentina y Europa; en paralelo desarrolló una obra plástica que hoy se mueve en el límite entre la figuración y la abstracción.</p>
+    <a class="btn" href="#pinturas">Ver las pinturas <span aria-hidden="true">↓</span></a>
+  </div>
+  <figure>
+    <button type="button" data-s="incertidumbre-sostenida" aria-label="Incertidumbre Sostenida"><img class="hi" data-s="incertidumbre-sostenida" data-k="f" alt="Incertidumbre Sostenida" width="2359" height="2560" fetchpriority="high"></button>
+    <figcaption>Incertidumbre Sostenida · acrílico y óleo pastel sobre tela · 100 x 100 cm · 2023</figcaption>
+  </figure>
+</div>
+
+<section id="pinturas"><div class="wrap">
+  <div class="sh"><h2>Pinturas</h2><p class="note">Acrílico y óleo pastel sobre madera, tela y papel, 2020–2023. <a class="buyl" href="#contacto">Comprar o encargar una obra →</a></p></div>
+  <div class="wall" id="wp"></div>
+</div></section>
+
+<section id="obra-sobre-papel"><div class="wrap">
+  <div class="sh"><h2>Suite Rembrandt</h2><p class="note">Veinte obras sobre papel, 2023. Acrílico y óleo pastel, 21 x 30 cm cada una.</p></div>
+  <div class="wall d" id="wd"></div>
+</div></section>
+
+<section id="exposicion"><div class="wrap">
+  <div class="expo">
+    <div>
+      <h2>De la figuración a la abstracción</h2>
+      <p class="meta">Muestra individual · Estudio de Arte Cueto, Mercedes, Buenos Aires · 2023</p>
+      <p>Esta exposición reunió las obras abstractas que Pablo creó en los tres años anteriores, cada una construida a partir del color, la textura y la forma. Su obra evolucionó naturalmente hasta llegar a la abstracción, con un estilo y una técnica propios en este nuevo territorio.</p><p>Más allá de su reputación como ilustrador periodístico, la muestra reúne obras abstractas que exploran emociones y sensaciones con apenas unas pocas huellas de la figuración.</p>
+    </div>
+    <blockquote>“La obra de Pablo Blasberg es vida. Dialoga el color, la textura y el trazo en movimiento lento, burbujeante, evolutivo. Zigzagueos del verde caprichoso. Vuelos intensos, azules, celeste turquesa y ocres tormentosos furiosos escurridizos. Paseos por los grises ásperos e inmediatamente el brote fresco, de transparente jade. Líneas castañas y canelas en alud precipitado de blancos crudos. Mediterráneos espejados cristalinos, lejanos, solitarios. Es textil suave, tibio, tranquilo. Trama surgente, enredada violenta pero aterciopelada que se esfuma en fieltros esponjosos. Aromas lilas y dulces. Naranjas y rojos danzantes, quemazón y ardor. Es paso y es huella: la de un artista que imprime en líneas negras y blancas su rúbrica, su narración de viajero por dos mundos de la verdad a la ficción, de la figuración a la abstracción.”<cite>Gabi Bourdieu, 2023</cite></blockquote>
+  </div>
+  <figure class="ph"><img data-s="expo-sala" data-k="x" alt="Inauguración en el Estudio de Arte Cueto, 2023" loading="lazy" width="1128" height="560"><img data-s="expo-pared" data-k="x" alt="Inauguración en el Estudio de Arte Cueto, 2023" loading="lazy" width="1128" height="560"><figcaption>Inauguración en el Estudio de Arte Cueto, 2023</figcaption></figure>
+</div></section>
+
+<section id="mirar"><div class="wrap">
+  <div class="expo">
+    <div><h2>Mirar para verse</h2><p class="meta">Con el escultor Félix Cáceres Pagés · Sala B, Museo de Arte de Mercedes (MAMM) · agosto de 2023</p></div>
+    <div class="mtx"><p>Una muestra de arte abstracto que reunió más de treinta pinturas en técnicas mixtas de Pablo Blasberg junto a esculturas de Félix Cáceres Pagés. Se inauguró el sábado 19 de agosto de 2023 en la Sala B del Museo de Arte de Mercedes y estuvo abierta hasta fines de ese mes.</p><p>La propuesta buscó explorar las capas de la identidad, la percepción y la introspección, e invitó al espectador a mirar más allá de la superficie.</p></div>
+  </div>
+  <figure class="pano"><img data-s="mamm-panoramica" data-k="x" alt="La Sala B del Museo de Arte de Mercedes durante la muestra" loading="lazy" width="2646" height="586"><figcaption>La Sala B del Museo de Arte de Mercedes durante la muestra</figcaption></figure>
+  <figure class="just">
+    <div class="jrow"><img data-s="mamm-escultura" data-k="x" alt="Inauguración en el MAMM, agosto de 2023" loading="lazy" width="1080" height="810" style="flex:1.333"><img data-s="mamm-artistas" data-k="x" alt="Pablo Blasberg, Félix Cáceres Pagés" loading="lazy" width="720" height="409" style="flex:1.76"></div>
+    <div class="jrow"><img data-s="mamm-recorrido" data-k="x" alt="Inauguración en el MAMM, agosto de 2023" loading="lazy" width="1080" height="810" style="flex:1.333"><img data-s="mamm-sala-noche" data-k="x" alt="Inauguración en el MAMM, agosto de 2023" loading="lazy" width="1080" height="810" style="flex:1.333"></div>
+    <figcaption>Inauguración en el MAMM, agosto de 2023</figcaption>
+  </figure>
+  <div class="vid">
+    <div class="vtx">
+      <h3>En el CAPBA Distrito V, 2024</h3>
+      <p>En julio de 2024 la muestra se presentó en la sede del Colegio de Arquitectos de la Provincia de Buenos Aires, Distrito V. El video, realizado por la institución, registra la inauguración del 12 de julio.</p>
+      <a class="btn" href="https://www.youtube.com/watch?v=xr1ZrwdV4aI" target="_blank" rel="noopener">Ver en YouTube <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure>
+      <button type="button" class="yt" id="yt" aria-label="Reproducir el video"><img src="/img/x/video.webp" alt="" loading="lazy" width="1280" height="720"><span class="pl"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button>
+      <figcaption>Video: CAPBA Distrito V</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section id="bio"><div class="wrap">
+  <h2>Bio</h2>
+  <figure class="wide"><img data-s="pablo-retrato" data-k="x" alt="Pablo Blasberg" loading="lazy" width="1347" height="701"><figcaption>Foto: Karina Vola</figcaption></figure>
+  <div class="bio"><p>Pablo Blasberg nació en Buenos Aires en 1970. En su adolescencia estudió pintura con Naum Goijman y dibujo con Carlos Garaycochea. A los 16 años publicó sus primeros trabajos como ilustrador, y a los 19 entró al diario Clarín como dibujante. Durante una década trabajó en la redacción de los diarios de mayor tirada de la Argentina, Clarín (1988–1993) y La Nación (1993–1998), ilustrando las noticias del día.</p><p>En 1998 se instaló en Madrid y empezó a publicar en Europa, en diarios, revistas y libros. Fue colaborador permanente de los diarios españoles El Mundo, El País y ABC. En 2004 volvió a la Argentina y siguió publicando internacionalmente a través de la agencia inglesa Ikon Images. Entre 2005 y 2015 ilustró el cuerpo principal de Clarín; entre 2009 y 2019, la página editorial diaria de El Diario de la República; y entre 2011 y 2015 escribió y dibujó la historieta “Barman, el mozo” en el Diario Muy, del grupo Clarín.</p><p>Escribió más de 300 artículos periodísticos de divulgación sobre diseño e ilustración digital en las revistas Macworld, Personal Computer, PC Today y ComputerHoy, y da charlas y capacitaciones en universidades y empresas. Entre 2016 y 2024 fue Jefe de Infografía de la Agencia Nacional de Noticias Télam. Hoy dirige expres.ar, su propio estudio de comunicación.</p><p>Desde el año 2000 desarrolla una obra plástica en paralelo a su trabajo como ilustrador; asistió a los talleres de Carlos Uría, Fernando O’Connor, Miguel Ronsino y Juan Astica. Entre 2009 y 2010 fue curador de la Galería de Arte Primer Piso (CABA). Su obra actual se centra en la pintura abstracta.</p></div>
+  <figure class="jury" id="jurado"><div class="jrow"><img data-s="jurado" data-k="x" alt="Eduardo Stupía, Carlos Arnaiz y Pablo Blasberg, miembros del jurado; a la derecha, deliberando para elegir la obra ganadora." loading="lazy" width="2576" height="1605" style="flex:1.605"><img data-s="jurado-trabajo" data-k="x" alt="El jurado deliberando frente a las obras" loading="lazy" width="2200" height="1552" style="flex:1.418"></div><figcaption><b>Jurado del XXXIX Salón de Pintura del Colegio de Abogados de Mercedes, 2024. </b>Eduardo Stupía, Carlos Arnaiz y Pablo Blasberg, miembros del jurado; a la derecha, deliberando para elegir la obra ganadora.</figcaption></figure>
+  <div class="lists">
+    <div><h3>Premios y jurados</h3><ul class="rows"><li><b>2024</b><span><a href="#jurado">Jurado del Salón de Pintura del Colegio de Abogados de Mercedes, junto a Eduardo Stupía y Carlos Arnaiz <i aria-hidden="true">↗</i></a></span></li><li><b>2022</b><span>37° Salón de Pintura, Colegio de Abogados de Mercedes · Mención especial</span></li><li><b>2020</b><span>43° Salón Anual de Pintura Enrique José de Larrañaga · Mención especial</span></li><li><b>1990</b><span>Bienal de Arte Joven, Ciudad de Buenos Aires · Primer premio</span></li><li><b>1989</b><span>Concurso Clarín para ilustradores y caricaturistas · Segundo premio</span></li></ul></div>
+    <div><h3>Exposiciones</h3><ul class="rows"><li><b>2024</b><span><a href="#mirar">“Mirar para verse”, CAPBA Distrito 5 <i aria-hidden="true">↗</i></a></span></li><li><b>2023</b><span><a href="#mirar">“Mirar para verse”, Museo de Arte de Mercedes (MAMM) <i aria-hidden="true">↗</i></a></span></li><li><b>2023</b><span>“Ser o no ser”, Teatro Talía (Mercedes, BA)</span></li><li><b>2023</b><span><a href="#exposicion">“De la figuración a la abstracción”, Estudio de Arte Cueto (Mercedes, BA) <i aria-hidden="true">↗</i></a></span></li><li><b>2022</b><span>“Humor en Cuadritos”, Estudio de Arte Cueto (Mercedes, BA)</span></li><li><b>2022</b><span>Salón Anual de Pintura (Mercedes, BA) · Seleccionado</span></li><li><b>2019</b><span>“Procesos Creativos”, dibujos y pinturas, Museo Municipal de Arte MAMM (Mercedes, BA)</span></li><li><b>2013</b><span>“Periodismo sin palabras”, Museo Histórico Víctor Míguez (Mercedes, BA)</span></li><li><b>2013</b><span>“Let’s put out the abuse”, muestra itinerante por el Día contra la Violencia de Género, desde la Comunidad de Madrid por España, Portugal y otras capitales europeas</span></li><li><b>2010</b><span>“Ilustración Editorial”, ilustraciones de opinión en Vía Rivadavia (San Luis)</span></li><li><b>2009</b><span>“Graforismos”, Complejo Cultural Ameghino Marín (Mercedes, BA)</span></li><li><b>2008</b><span>“Graforismos”, Galería de Arte Caravaggio (CABA)</span></li><li><b>2007</b><span>“Graforismos”, pinturas y objetos, Galería de Arte Primer Piso (CABA)</span></li><li><b>2001</b><span>Bienal de Humor Gráfico “Quevedos” (Madrid, España)</span></li><li><b>1999</b><span>“El tercer milenio”, Universidad de Alcalá de Henares (Madrid, España)</span></li></ul></div>
+  </div>
+</div></section>
+
+<section id="contacto"><div class="wrap contact">
+  <figure class="wide"><img data-s="pablo-silueta" data-k="x" alt="Pablo Blasberg" loading="lazy" width="1128" height="560"><figcaption>Foto: Karina Vola</figcaption></figure>
+  <div>
+    <h2>Contacto</h2>
+    <div class="buy"><b>Venta de obra y encargos</b><p>Si le interesa comprar alguna obra o encargar una pieza, contácteme por mail o por Instagram.</p></div>
+    <p class="note" style="margin:0 0 28px">Por muestras o prensa, escribime o seguí el taller en Instagram.</p>
+    <div class="links">
+      <a href="mailto:pablo@blasberg.com"><span>pablo@blasberg.com</span><small>Mail</small></a>
+      <a href="https://www.instagram.com/blasberg.art/" rel="me noopener" target="_blank"><span>@blasberg.art</span><small>Instagram</small></a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© Pablo Blasberg · Mercedes, Buenos Aires</span>
+  <nav><a href="https://www.blasberg.com">www.blasberg.com · Ilustración e infografía</a><a href="https://www.expres.ar">www.expres.ar · Estudio de comunicación</a></nav>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visor de obra">
+  <div class="top">
+    <div class="ttl" id="lbt"></div>
+    <div class="ctl">
+      <button class="ib" id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="ib" id="next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="ib" id="close" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="stage" id="stage"><img id="lbi" alt=""></div>
+  <div class="cnt" id="cnt"></div>
+</div>
+
+<script>
+{
+const ITEMS=[{"s":"incertidumbre-sostenida","t":"Incertidumbre Sostenida","k":"p","m":"canvas","z":"100 x 100","y":2023,"w":2359,"h":2560,"o":"2023/03/20230310_170248-01-scaled.jpeg","f":50},{"s":"probando-telas-n-1","t":"Probando Telas N° 1","k":"p","m":"canvas","z":"50 x 100","y":2022,"w":1410,"h":2576,"o":"2023/03/PROBANDO-TELAS-N°-1.jpg","f":35,"v":"v"},{"s":"probando-telas-n-2","t":"Probando Telas N° 2","k":"p","m":"canvas","z":"50 x 100","y":2022,"w":1462,"h":2576,"o":"2023/03/PROBANDO-TELAS-N°-2.jpg","f":70},{"s":"dypticollage-i","t":"Dypticollage I","k":"p","m":"collage","z":"","y":2020,"w":1955,"h":2576,"o":"2023/03/new","f":40},{"s":"dypticollage-ii","t":"Dypticollage II","k":"p","m":"collage","z":"","y":2020,"w":1945,"h":2576,"o":"2023/03/new","f":40},{"s":"sin-titulo-i","t":"Sin título I","k":"p","m":"mixed","z":"","y":2022,"w":1822,"h":2576,"o":"2023/03/new","f":40,"v":"c"},{"s":"sin-titulo-ii","t":"Sin título II","k":"p","m":"mixed","z":"","y":2022,"w":1815,"h":2576,"o":"2023/03/new","f":40},{"s":"sin-titulo-iii","t":"Sin título III","k":"p","m":"mixed","z":"","y":2022,"w":1863,"h":2576,"o":"2023/03/new","f":40},{"s":"paisaje-interior-n-1","t":"Paisaje Interior N° 1","k":"p","m":"wood","z":"35 x 45","y":2020,"w":1486,"h":2096,"o":"2023/03/PAISAJE-INTERIOR-N°-1.jpeg","f":40,"v":"v"},{"s":"paisaje-interior-redblue-n-1","t":"Paisaje Interior Redblue N° 1","k":"p","m":"wood","z":"35 x 45","y":2020,"w":766,"h":1080,"o":"2023/03/PAISAJE-INTERIOR-REDBLUE-N°1.jpg","f":45},{"s":"paisaje-interior-redblue-n-2","t":"Paisaje Interior Redblue N° 2","k":"p","m":"wood","z":"35 x 45","y":2020,"w":767,"h":1080,"o":"2023/03/PAISAJE-INTERIOR-REDBLUE-N°2.jpg","f":40},{"s":"paisaje-interior-brown-n-1","t":"Paisaje Interior Brown N° 1","k":"p","m":"wood","z":"35 x 45","y":2020,"w":761,"h":1080,"o":"2023/03/PAISAJE-INTERIOR-BROWN-N°1.jpg","f":40},{"s":"paisaje-exterior-n-1","t":"Paisaje Exterior N° 1","k":"p","m":"wood","z":"35 x 45","y":2020,"w":762,"h":1080,"o":"2023/03/PAISAJE-EXTERIOR-N°1.jpg","f":30},{"s":"abstraccion-fria-n-1","t":"Abstracción Fría N° 1","k":"p","m":"wood","z":"35 x 45","y":2020,"w":768,"h":1080,"o":"2023/03/ABSTRACCION-FRIA-N°1.jpg","f":45},{"s":"abstraccion-fria-n-2","t":"Abstracción Fría N° 2","k":"p","m":"wood","z":"35 x 45","y":2020,"w":761,"h":1080,"o":"2023/03/ABSTRACCION-FRIA-N°2.jpg","f":40,"v":"v"},{"s":"abstraccion-fria-n-3","t":"Abstracción Fría N° 3","k":"p","m":"wood","z":"35 x 45","y":2020,"w":775,"h":1080,"o":"2023/03/ABSTRACCION-FRIA-N°3.jpg","f":45},{"s":"abstraccion-fria-n-4","t":"Abstracción Fría N° 4","k":"p","m":"wood","z":"35 x 45","y":2020,"w":773,"h":1080,"o":"2023/03/ABSTRACCION-FRIA-N°4.jpg","f":30},{"s":"abstraccion-figurativa-n-2","t":"Abstracción Figurativa N° 2","k":"p","m":"wood","z":"35 x 45","y":2020,"w":775,"h":1080,"o":"2023/03/ABSTRACCION-FIGURATIVA-N°2.jpg","f":30},{"s":"abstraccion-figurativa-n-3","t":"Abstracción Figurativa N° 3","k":"p","m":"wood","z":"35 x 45","y":2020,"w":754,"h":1080,"o":"2023/03/ABSTRACCION-FIGURATIVA-N°3.jpg","f":40,"v":"v"},{"s":"abstraccion-figurativa-n-4","t":"Abstracción Figurativa N° 4","k":"p","m":"wood","z":"35 x 45","y":2020,"w":762,"h":1080,"o":"2023/03/ABSTRACCION-FIGURATIVA-N°4.jpg","f":50},{"s":"abstraccion-figurativa-n-5","t":"Abstracción Figurativa N° 5","k":"p","m":"wood","z":"35 x 45","y":2020,"w":773,"h":1080,"o":"2023/03/ABSTRACCION-FIGURATIVA-N°5.jpg","f":50,"v":"v"},{"s":"abstraccion-figurativa-n-6","t":"Abstracción Figurativa N° 6","k":"p","m":"wood","z":"35 x 45","y":2020,"w":770,"h":1080,"o":"2023/03/ABSTRACCION-FIGURATIVA-N°6.jpg","f":45},{"s":"abstraccion-figurativa-violet","t":"Abstracción Figurativa Violet","k":"p","m":"wood","z":"35 x 45","y":2020,"w":762,"h":1080,"o":"2023/03/ABSTRACCION-FIGURATIVA-VIOLET.jpg","f":40},{"s":"abstraccion-escultorica-n-1","t":"Abstracción Escultórica N° 1","k":"p","m":"wood","z":"35 x 45","y":2020,"w":757,"h":1080,"o":"2023/03/ABSTRACCION-ESCULTORICA-N°1.jpg","f":45},{"s":"abstraccion-blue-n-1","t":"Abstracción Blue N° 1","k":"p","m":"wood","z":"35 x 45","y":2020,"w":772,"h":1080,"o":"2023/03/ABSTRACCION-BLUE-N°1.jpg","f":50},{"s":"abstraccion-blue-n-2","t":"Abstracción Blue N° 2","k":"p","m":"wood","z":"35 x 45","y":2020,"w":760,"h":1080,"o":"2023/03/ABSTRACCION-BLUE-N°2.jpg","f":40},{"s":"abstraccion-brown","t":"Abstracción Brown","k":"p","m":"wood","z":"35 x 45","y":2020,"w":776,"h":1080,"o":"2023/03/ABSTRACCION-BROWN.jpg","f":60},{"s":"abstraccion-red","t":"Abstracción Red","k":"p","m":"wood","z":"35 x 45","y":2020,"w":775,"h":1080,"o":"2023/03/ABSTRACCION-RED.jpg","f":30},{"s":"suite-rembrandt-01","t":"Suite Rembrandt N° 1","k":"d","m":"paper","z":"21 x 30","y":2023,"w":801,"h":1080,"o":"2023/03/Rembrandt_01.jpg","f":35},{"s":"suite-rembrandt-02","t":"Suite Rembrandt N° 2","k":"d","m":"paper","z":"21 x 30","y":2023,"w":759,"h":1080,"o":"2023/03/Rembrandt_02.jpg","f":35},{"s":"suite-rembrandt-03","t":"Suite Rembrandt N° 3","k":"d","m":"paper","z":"21 x 30","y":2023,"w":753,"h":1080,"o":"2023/03/Rembrandt_03.jpg","f":35},{"s":"suite-rembrandt-04","t":"Suite Rembrandt N° 4","k":"d","m":"paper","z":"21 x 30","y":2023,"w":760,"h":1080,"o":"2023/03/Rembrandt_04.jpg","f":35},{"s":"suite-rembrandt-05","t":"Suite Rembrandt N° 5","k":"d","m":"paper","z":"21 x 30","y":2023,"w":757,"h":1080,"o":"2023/03/Rembrandt_05.jpg","f":40},{"s":"suite-rembrandt-06","t":"Suite Rembrandt N° 6","k":"d","m":"paper","z":"21 x 30","y":2023,"w":776,"h":1080,"o":"2023/03/Rembrandt_06.jpg","f":40},{"s":"suite-rembrandt-07","t":"Suite Rembrandt N° 7","k":"d","m":"paper","z":"21 x 30","y":2023,"w":771,"h":1080,"o":"2023/03/Rembrandt_07.jpg","f":30},{"s":"suite-rembrandt-08","t":"Suite Rembrandt N° 8","k":"d","m":"paper","z":"21 x 30","y":2023,"w":773,"h":1080,"o":"2023/03/Rembrandt_08.jpg","f":40},{"s":"suite-rembrandt-09","t":"Suite Rembrandt N° 9","k":"d","m":"paper","z":"21 x 30","y":2023,"w":792,"h":1080,"o":"2023/03/Rembrandt_09.jpg","f":30},{"s":"suite-rembrandt-10","t":"Suite Rembrandt N° 10","k":"d","m":"paper","z":"21 x 30","y":2023,"w":776,"h":1080,"o":"2023/03/Rembrandt_10.jpg","f":35},{"s":"suite-rembrandt-11","t":"Suite Rembrandt N° 11","k":"d","m":"paper","z":"21 x 30","y":2023,"w":749,"h":1080,"o":"2023/03/Rembrandt_11.jpg","f":35},{"s":"suite-rembrandt-12","t":"Suite Rembrandt N° 12","k":"d","m":"paper","z":"21 x 30","y":2023,"w":753,"h":1080,"o":"2023/03/Rembrandt_12.jpg","f":30},{"s":"suite-rembrandt-13","t":"Suite Rembrandt N° 13","k":"d","m":"paper","z":"21 x 30","y":2023,"w":761,"h":1080,"o":"2023/03/Rembrandt_13.jpg","f":35},{"s":"suite-rembrandt-14","t":"Suite Rembrandt N° 14","k":"d","m":"paper","z":"21 x 30","y":2023,"w":766,"h":1080,"o":"2023/03/Rembrandt_14.jpg","f":30,"v":"v"},{"s":"suite-rembrandt-15","t":"Suite Rembrandt N° 15","k":"d","m":"paper","z":"21 x 30","y":2023,"w":755,"h":1080,"o":"2023/03/Rembrandt_15.jpg","f":40,"v":"v"},{"s":"suite-rembrandt-16","t":"Suite Rembrandt N° 16","k":"d","m":"paper","z":"21 x 30","y":2023,"w":757,"h":1080,"o":"2023/03/Rembrandt_16.jpg","f":35},{"s":"suite-rembrandt-17","t":"Suite Rembrandt N° 17","k":"d","m":"paper","z":"21 x 30","y":2023,"w":733,"h":1080,"o":"2023/03/Rembrandt_17.jpg","f":35},{"s":"suite-rembrandt-18","t":"Suite Rembrandt N° 18","k":"d","m":"paper","z":"21 x 30","y":2023,"w":774,"h":1080,"o":"2023/03/Rembrandt_18.jpg","f":30,"v":"v"},{"s":"suite-rembrandt-19","t":"Suite Rembrandt N° 19","k":"d","m":"paper","z":"21 x 30","y":2023,"w":750,"h":1080,"o":"2023/03/Rembrandt_19.jpg","f":35},{"s":"suite-rembrandt-20","t":"Suite Rembrandt N° 20","k":"d","m":"paper","z":"21 x 30","y":2023,"w":761,"h":1080,"o":"2023/03/Rembrandt_20.jpg","f":30}];
+const MAT={"canvas": "Acrílico y óleo pastel sobre tela", "wood": "Acrílico y óleo pastel sobre madera", "paper": "Acrílico y óleo pastel sobre papel", "collage": "Acrílico y collage sobre tela", "mixed": "Acrílico y óleo pastel"};
+const PH={"pablo-silueta": "2023/03/bio.jpg", "expo-sala": "2023/04/expo-01-1.jpg", "expo-pared": "2023/04/expo-03-1.jpg", "pablo-retrato": "2023/07/pablo-blasberg-perfil-02.jpg"};
+const SRC=window.SRC||((s,k)=>'/img/'+k+'/'+s+'.webp');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const by=s=>ITEMS.find(i=>i.s===s);
+const meta=i=>MAT[i.m]+(i.z?' · '+i.z+' cm':'')+' · '+i.y;
+const SOLDL={"v": "Vendida", "c": "Colección privada"};
+const card=(i,n)=>`<button class="card" data-s="${i.s}" aria-label="${esc(i.t)}"><span class="im">${i.v?'<span class="pill">● '+SOLDL[i.v]+'</span>':''}<img data-s="${i.s}" data-k="t" alt="${esc(i.t)}" loading="${n<4?'eager':'lazy'}" width="${i.w}" height="${i.h}" style="object-position:${i.w>i.h?i.f+'% 50%':'50% '+i.f+'%'}"></span><span class="t">${esc(i.t)}</span><span class="m">${esc(meta(i))}</span></button>`;
+const P=ITEMS.filter(i=>i.k==='p'),D=ITEMS.filter(i=>i.k==='d');
+document.getElementById('wp').innerHTML=P.map(card).join('');
+document.getElementById('wd').innerHTML=D.map(card).join('');
+document.querySelectorAll('img[data-s]').forEach(im=>{const k=im.dataset.k,s=im.dataset.s;
+  im.onload=()=>im.classList.add('ok');
+  im.src=k==='x'?SRC(s,'x',PH[s]):SRC(s,k,(by(s)||{}).o);if(im.complete)im.classList.add('ok')});
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt'),cnt=document.getElementById('cnt'),stage=document.getElementById('stage');
+let list=[],idx=0,last=null;
+function open(s){const it=by(s);list=it.k==='p'?P:D;idx=list.indexOf(it);last=document.activeElement;show();lb.classList.add('on');document.body.style.overflow='hidden';document.getElementById('close').focus()}
+function show(){const i=list[idx];lbi.classList.remove('ok');lbi.onload=()=>lbi.classList.add('ok');lbi.src=SRC(i.s,'f',i.o);lbi.alt=i.t;
+  lbt.innerHTML='<b>'+esc(i.t)+(i.v?' <em class="pill in">● '+SOLDL[i.v]+'</em>':'')+'</b><span>'+esc(meta(i))+'</span>';cnt.textContent=(idx+1)+' / '+list.length;
+  const nx=list[(idx+1)%list.length];new Image().src=SRC(nx.s,'f',nx.o)}
+function step(d){stage.classList.remove('zm');lbi.style.transformOrigin='';idx=(idx+d+list.length)%list.length;show()}
+function close(){stage.classList.remove('zm');lb.classList.remove('on');document.body.style.overflow='';lbi.removeAttribute('src');if(last)last.focus()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-s].card, figure button[data-s]');if(b)open(b.dataset.s)});
+const yt=document.getElementById('yt');yt.addEventListener('click',()=>{const f=document.createElement('iframe');f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube-nocookie.com/embed/xr1ZrwdV4aI?autoplay=1&rel=0&playsinline=1&origin='+encodeURIComponent(location.origin);f.title=yt.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;yt.replaceChildren(f);yt.style.cursor='auto'},{once:true});
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);document.getElementById('close').onclick=close;
+stage.addEventListener('click',e=>{if(e.target===lbi){const zm=stage.classList.toggle('zm');if(zm)pan(e);else lbi.style.transformOrigin='';return}if(e.target===stage)close()});
+function pan(e){const r=lbi.getBoundingClientRect();lbi.style.transformOrigin=((e.clientX-r.left)/r.width*100)+'% '+((e.clientY-r.top)/r.height*100)+'%'}
+stage.addEventListener('mousemove',e=>{if(stage.classList.contains('zm')){const r=stage.getBoundingClientRect();lbi.style.transformOrigin=((e.clientX-r.left)/r.width*100)+'% '+((e.clientY-r.top)/r.height*100)+'%'}});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+let sx=null,sy=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+stage.addEventListener('touchmove',e=>{if(stage.classList.contains('zm')){const t=e.touches[0],r=stage.getBoundingClientRect();lbi.style.transformOrigin=((t.clientX-r.left)/r.width*100)+'% '+((t.clientY-r.top)/r.height*100)+'%'}},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null||stage.classList.contains('zm')){sx=null;return}const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)step(dx<0?1:-1);sx=null},{passive:true});
+}
+</script>
+</body>
+</html>
